@@ -66,7 +66,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><b>🎁 会「拆开」的礼物</b> — 导出的 .html 自带贺卡与开箱动画，对方双击就能收下你的心意</td>
-<td width="50%" valign="top"><b>📱 全端适配</b> — 手机 / 平板 / 电脑自适应，随时随地装扮你的圣诞树</td>
+<td width="50%" valign="top"><b>🎵 氛围与音乐盒</b> — 极光、流星、飘雪与明月，Web Audio 八音盒旋律，冬夜仪式感拉满</td>
 </tr>
 </table>
 
@@ -136,20 +136,6 @@
 <td align="center"><img src="docs/images/preset-sakura.jpg" alt="樱粉童话夜模版：樱花粉树冠与珍珠链" width="440"><br><sub><b>🌸 樱粉童话夜</b></sub></td>
 </tr>
 </table>
-
-<details>
-<summary><b>📱 移动端界面</b>（点击展开）</summary>
-
-<br>
-
-<table>
-<tr>
-<td align="center"><img src="docs/images/mobile-ui.jpg" alt="手机端 DIY 工坊面板" width="260"><br><sub>移动端 · 工坊随身</sub></td>
-<td align="center"><img src="docs/images/mobile-clean.jpg" alt="手机端全屏圣诞树场景" width="260"><br><sub>移动端 · 全屏场景</sub></td>
-</tr>
-</table>
-
-</details>
 
 ---
 
@@ -248,16 +234,7 @@ python -m http.server 8000   # 然后访问 http://localhost:8000
 
 <br>
 
-双击 .html 文件，浏览器会自动打开，点击「✨ 拆开圣诞礼物」即可。手机上用浏览器打开这个文件也可以。
-
-</details>
-
-<details>
-<summary><b>手机上可以玩吗？</b></summary>
-
-<br>
-
-可以。界面针对手机做了全屏适配，拖拽旋转、点按挂饰都能用；当然在大屏上装饰更过瘾。
+双击 .html 文件，浏览器会自动打开，点击「✨ 拆开圣诞礼物」即可。
 
 </details>
 
