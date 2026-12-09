@@ -144,8 +144,8 @@
 
 <table>
 <tr>
-<td align="center"><img src="docs/images/mobile-frozen.jpg" alt="手机端极光冰雪秘境" width="260"><br><sub>移动端 · 极光冰雪秘境</sub></td>
-<td align="center"><img src="assets/preview-mobile.jpg" alt="手机端经典浮空雪岛" width="260"><br><sub>移动端 · 经典浮空雪岛</sub></td>
+<td align="center"><img src="docs/images/mobile-ui.jpg" alt="手机端 DIY 工坊面板" width="260"><br><sub>移动端 · 工坊随身</sub></td>
+<td align="center"><img src="docs/images/mobile-clean.jpg" alt="手机端全屏圣诞树场景" width="260"><br><sub>移动端 · 全屏场景</sub></td>
 </tr>
 </table>
 
